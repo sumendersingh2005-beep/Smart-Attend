@@ -1,0 +1,187 @@
+/* Base Layout */
+.calendar-container {
+  width: 360px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', sans-serif;
+  user-select: none;
+}
+
+.calendar-header {
+  display: flex;
+  
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.calendar-header .selectors {
+  display: flex;
+  gap: 15px;
+}
+
+.calendar-header select {
+  padding: 6px 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: #f5f5f5;
+  font-weight: 500;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s, background-color 0.2s;
+}
+
+.calendar-header select:hover {
+  border-color: #999;
+  background: #eee;
+}
+.nav-buttons {
+  display: flex;
+  align-items: center;
+  gap: 41px;
+}
+.calendar-header button {
+  background: #f0f0f0;
+  border: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.calendar-header button:hover {
+  background: #ddd;
+}
+
+/* Arrow Buttons */
+.arrow-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.arrow-buttons button {
+  font-size: 18px;
+  padding: 4px 10px;
+  background: #f7f7f7;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.arrow-buttons button:hover {
+  transform: scale(1.1);
+  background: #e3e3e3;
+}
+
+/* Weekday Labels */
+.calendar-weekdays {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 6px;
+  font-weight: bold;
+  font-size: 13px;
+  color: #666;
+  text-align: center;
+}
+
+/* Day Cells */
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+}
+
+.calendar-grid div {
+  text-align: center;
+  padding: 10px 0;
+  border-radius: 6px;
+  transition: background 0.3s, transform 0.2s;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.calendar-grid div:hover {
+  background-color: #fdcd7b;
+  color: white;
+  transform: scale(1.05);
+}
+
+.today {
+  background-color: #fdcd7b;
+  color: white;
+  font-weight: bold;
+}
+.today-button {
+  background-color: #fff;
+  border: 1px solid #feca72;
+  color: #f7b749;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 15px auto;
+  display: block;
+  transition: all 0.35s ease;
+  box-shadow: 0 3px 6px rgba(97, 71, 24, 0.2);
+  letter-spacing: 0.5px;
+}
+
+.today-button:hover {
+  background-color: #fbc76c;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(253, 205, 123, 0.4);
+}
+
+.today-button:active {
+  transform: scale(0.98);
+  background-color: #f1b64e;
+  box-shadow: 0 3px 8px rgba(253, 205, 123, 0.3);
+}
+
+
+
+
+/* Transition Animation */
+.calendar-transition {
+  animation: fadeSlide 0.4s ease-in-out;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media screen and (max-width: 400px) {
+  .calendar-container {
+    width: 90%;
+    padding: 15px;
+  }
+  .calendar-header {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+.calendar-div{
+  display: flex;
+  justify-content: center; 
+}
+.card-head{
+  margin: 0px 0px 20px 0px;
+}

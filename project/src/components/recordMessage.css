@@ -1,0 +1,22 @@
+.bulk-btn-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 15px;
+}
+
+.bulk-msg-btn {
+  padding: 10px 18px;
+  background-color: #fbab23;
+  color: white;
+  border: none;
+  border-radius: 22px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.bulk-msg-btn:hover {
+  background-color: #e69b1f;
+  transform: translateY(-2px);
+}

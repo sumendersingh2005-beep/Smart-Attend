@@ -1,0 +1,11 @@
+.main-login
+{
+    content: "#";
+    background:#f6f6f6;
+    position: absolute;
+    height: 97%;
+    width: 99%;  
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}

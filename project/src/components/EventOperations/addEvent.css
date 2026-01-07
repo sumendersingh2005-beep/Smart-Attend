@@ -1,0 +1,81 @@
+.add-event-outer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* padding: 40px; */
+}
+
+#add-event-card {
+  background-color:#fff; 
+  border-radius: 20px;
+  padding: 30px;
+  width: 270px;
+  box-shadow: 0px 0px 0px 3px rgb(238, 238, 238);
+  font-family:sans-serif;
+}
+.inner-most-add{
+    margin-left:30px;
+}
+.inner-most label {
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.custom-input {
+  background-color: #f3f3f3;
+  border: none;
+  border-radius: 8px;
+  height: 40px;
+}
+
+.custom-input textarea {
+  border-radius: 8px;
+}
+#ev-name{
+    border-radius: 8px;
+    height: 32px;
+    width: 89%;
+    font-size: 1rem;
+    background:#f6f6f6;
+    border: 2px solid #e9e9e9;
+}
+#ev-location{
+    border-radius: 8px;
+    height: 32px;
+    width: 89%;
+    font-size: 1rem;
+    background:#f6f6f6;
+    border: 2px solid #e9e9e9;
+}
+#ev-desci{
+    border-radius: 10px;
+    height: 60px;
+    width: 212px; 
+    font-size: 1rem;
+    background:#f6f6f6;
+    border: 2px solid #e9e9e9;
+}
+
+#add-event-btn { 
+   border-radius: 17px;
+    width: 89%;
+    height: 40px;
+    border: none;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    background: #fbab23;
+}
+
+#add-event-btn:hover {
+   background: #fff;
+    border: 1px solid #fbab23;
+    border-radius: 15px;
+    color: #262829;
+    transition: all .5s;
+}
+.heading-div{
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}

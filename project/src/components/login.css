@@ -1,0 +1,158 @@
+#root
+{
+    background: none;
+}
+.back{
+    content: "#"; 
+    position:relative;
+    height: 98%;
+    width: 99%;  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color:#fff;
+    height: 55%;
+    width: 250px;
+    border-radius: 17px;
+    /* box-shadow: 0 0px 2px rgb(238, 238, 238);  */
+    font-family:sans-serif;
+    transition: all 0.4s ease-in-out;
+    cursor: pointer;
+
+} 
+.inner-most-teacher{
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+.inner-most-student{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+.login-as{
+    color: #262829;
+    font-size: 1rem;
+    font-weight: 500;
+}
+#teacher-username{
+    color: #262829;
+    font-size: 1rem;
+    margin-right: 140px;
+}
+#t-username
+{
+    border-radius: 8px;
+    height: 35px;
+    width: 100%;
+    font-size: 1rem;
+    background:#f6f6f6;
+    border: 2px solid #e9e9e9;
+}
+#teacher-password{
+    color: #262829;
+    font-size: 1rem;
+    margin-right: 110px;
+}
+#t-password
+{
+    border-radius: 8px;
+    height: 30px;
+    width: 100%;
+    font-size: 1rem;
+    background:#f6f6f6;
+    border: 2px solid #e9e9e9;
+}
+#student-username{
+    color: #262829;
+    font-size: 1rem;
+    margin-right: 140px;
+}
+#s-username
+{
+    border-radius: 8px;
+    height: 35px;
+    width: 100%;
+    font-size: 1rem;
+    background:#f6f6f6;
+    border: 2px solid #e9e9e9;
+}
+#student-password{
+    color: #262829;
+    font-size: 1rem;
+    margin-right: 115px;
+}
+#s-password
+{
+    border-radius: 8px;
+    height: 30px;
+    width: 100%;
+    font-size: 1rem;
+    background:#f6f6f6;
+    border: 2px solid #e9e9e9;
+}
+#t-btn{
+    border-radius: 17px;
+    width: 100%;
+    height: 40px;
+    border: none;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    background: #fbab23;
+}
+#t-btn:hover{
+    background: #fff;
+    border: 1px solid #fbab23;
+    border-radius: 15px;
+    color: #262829;
+    transition: all .5s;
+}
+#s-btn{
+    margin-top: 10px;
+    border-radius: 17px;
+    width: 100%;
+    height: 40px;
+    border: none;
+    color: #fff;
+    font-size: 1rem;
+    cursor: pointer;
+    background: #fbab23;
+}
+#s-btn:hover{
+    background: #fff;
+    border: 1px solid #fbab23;
+    border-radius: 15px;
+    color: #262829;
+    transition: all .5s;
+}
+.signup
+{
+    color: #262829;
+    font-size: 0.8rem;
+}
+.sign-btn{
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: blue;
+    font-size: 0.89rem;
+    text-decoration: none;
+}
+.imge{
+    height: 90px;
+    width: 90px;
+    border-radius: 50%; 
+    cursor: pointer;
+    animation: none; 
+    overflow: none;
+} 

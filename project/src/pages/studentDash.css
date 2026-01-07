@@ -1,0 +1,236 @@
+.outermost{
+    height: auto;
+    width: 100%;
+    background:#f6f6f6;
+    display: flex;
+    font-family:Rubik, sans-serif; 
+}
+.leftdiv{
+    margin-top: 30px;
+    margin-left: 20px;
+    display: block;
+    width: auto;
+}
+.leftcondiv{
+    margin-top: 20px;
+    width: 100%;
+}
+#card{
+    display: flex; 
+    flex-direction: column;
+    background-color:#fff; 
+    height: auto;
+    width: 130%;
+    border-radius: 17px;
+    box-shadow: 0px 3px 3px 3px rgb(238, 238, 238); 
+    font-family: Rubik, sans-serif;
+    transition: all 0.4s ease-in-out;
+    cursor: pointer;
+}
+ul{
+    padding-inline-start: 30px;
+}
+.list{
+    list-style-type: none;
+    text-decoration: none;
+    margin-top: 20px;
+}
+.listcont{
+    margin-top: 20px;
+    text-decoration: none;
+    color: #262829;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: normal;
+    opacity: .8;
+}
+.listcont:hover{
+    color: #fdcd7b;
+}
+.rightdiv{
+    margin-top: 50px; 
+    width: 90%;
+    margin-right: 50px; 
+    border-radius: 17px;
+}
+.profile{ 
+    width: 100%; 
+    border-radius: 17px;
+}
+.rightcondiv1{
+    background-color: #fff;
+    border-radius: 17px;
+    box-shadow: 0px 3px 3px 3px rgb(238, 238, 238);
+    height: 125px;
+    padding: 30px; 
+    width: 93.5%;
+    display: flex;
+    align-items: center;
+    margin-left: 60px;
+}
+.proimg{
+    height: 85px;
+    width: 85px; 
+    border-radius: 50%;
+    border: 1px solid rgb(0, 0, 0);
+    cursor: pointer;
+}
+.sname{
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0px;
+    line-height: 1.5;
+    color: #262829;
+}
+.uname{
+    color: #262829;
+    margin: 0px;
+    font-size: 14px;
+    line-height: 1.5;
+    font-weight: 400;
+    opacity: .8;
+}
+.scont{
+    margin-left: 20px;
+}
+.rightcondiv2{
+    background-color: #fff;
+    box-shadow: 0px 3px 3px 3px rgb(238, 238, 238);
+    padding: 30px;
+    margin: 30px 0px 0px 20px;
+    border-radius: 17px;
+    width: 93.7%;
+    height: 320px;
+    font-family:Rubik, sans-serif; 
+}
+.over{
+    font-size: 15px;
+    font-weight: 600;
+    color: #262829;
+}
+.lists{
+    list-style-type: none;
+    text-decoration: none;
+    margin-top: 20px;
+}
+.listscontl{
+    text-decoration: none;
+    color: #262829;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: normal;
+    /* opacity: .8; */
+}
+.listscontr{
+    text-decoration: none;
+    color: #262829;
+    font-size: 13px;
+    font-weight: 550;
+    line-height: normal;
+    opacity: .8;
+}
+.sinlist{
+    margin-top: 35px;
+    padding: 0px;
+} 
+.sinfo{
+    display: flex;
+}
+.rightsinfo{
+    margin-left: 60px;
+}
+.Att{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px 20px 0px;
+}
+.events-div{
+    display: flex;
+    justify-content: space-evenly;
+}
+/* Tablet and Mobile Responsive Styles */
+@media (max-width: 1024px) {
+  .outermost {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .leftdiv {
+    width: 90%;
+    margin-left: 0;
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+  }
+
+  #card {
+    width: 100%;
+  }
+
+  .rightdiv {
+    width: 95%;
+    margin: 20px auto;
+  }
+
+  .rightcondiv1 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    margin-left: 0;
+    width: 100%;
+  }
+
+  .scont {
+    margin-left: 0;
+    margin-top: 15px;
+  }
+
+  .rightcondiv2 {
+    width: 95%;
+    margin-left: 0;
+    padding: 20px;
+  }
+
+  .sinfo {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .rightsinfo {
+    margin-left: 0;
+    margin-top: 20px;
+  }
+
+  
+  .events-div {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 0;
+  }}
+
+
+@media (max-width: 768px) {
+  .sname {
+    font-size: 14px;
+  }
+
+  .uname {
+    font-size: 12px;
+  }
+
+  .listscontl,
+  .listscontr {
+    font-size: 12px;
+  }
+
+  .listcont {
+    font-size: 13px;
+  }
+}
+.Events-div { 
+  display: flex;
+  justify-content: space-between;
+  }
